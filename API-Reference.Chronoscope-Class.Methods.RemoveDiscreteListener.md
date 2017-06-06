@@ -2,7 +2,7 @@
 Removes a listener method at the specified normalised event time.
 
 ```c#
-public bool RemoveDiscreteTimerListener(float normalisedEventTime, DiscreteListener listener)
+public bool RemoveDiscreteListener(float normalisedEventTime, DiscreteListener listener)
 ```
 
 ### Parameters
