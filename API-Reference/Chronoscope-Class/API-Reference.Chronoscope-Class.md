@@ -1,5 +1,5 @@
 ## Description
-The Chronoscope class is a Monobehaviour component that provides continuous[**Add Link**] and discrete[**Add Link**] event triggers.  More information about this component can be found here[**Add Link**].
+The Chronoscope class is a Monobehaviour component that provides [continuous](User-Guide.Continuous-and-Discrete-Events#continuous-events) and [discrete](User-Guide.Continuous-and-Discrete-Events#discrete-events) event triggers.  More information about this component can be found [here](User-Guide.Chronoscope-Timer).
 
 ## Variables
 |Name|Description|
