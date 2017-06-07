@@ -1,5 +1,5 @@
 ## Description
-The EasyLerp class is a Monobehaviour component that provides an interpolation profile.  For more information see [**Link**].
+The EasyLerp class is a Monobehaviour component that provides an interpolation profile.  For more information see [this](User-Guide.EasyLerp).
 
 ## Variables
 |Name|Description|
