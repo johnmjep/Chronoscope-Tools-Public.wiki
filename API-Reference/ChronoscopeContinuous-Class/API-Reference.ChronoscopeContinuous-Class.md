@@ -1,5 +1,5 @@
 ## Description
-The ChronoscopeContinuous class is a Monobehaviour component that provides continuous[**Add Link**] event triggers.  More information about this component can be found here[**Add Link**].
+The ChronoscopeContinuous class is a Monobehaviour component that provides [continuous](User-Guide.Continuous-and-Discrete-Events#continuous-events) event triggers.  More information about this component can be found [here](User-Guide.ChronoscopeContinuous-Timer).
 
 ## Variables
 |Name|Description|
