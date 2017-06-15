@@ -67,5 +67,5 @@ Set the inspector up as below..
 
 ![SlowMotion-Inspector](Images/SlowMotionExample-Inspector.png)
 
-And we're done, run the scene and when you press 's' time should slow down for a brief duration.  In my scene I've also dropped in a **MovingPlatform** from the earlier example [**LINK**] to make it more obvious.
+And we're done, run the scene and when you press 's' time should slow down for a brief duration.  In my scene I've also dropped in a **MovingPlatform** from the earlier [example](User-Guide.Examples-and-Tutorials.Moving-Platform) to make it more obvious.
 
