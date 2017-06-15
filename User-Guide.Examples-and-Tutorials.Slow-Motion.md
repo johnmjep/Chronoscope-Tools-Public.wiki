@@ -65,9 +65,7 @@ Back in Unity, create an empty GameObject called **SlowMotionController**, and d
 
 Set the inspector up as below..
 
-[**IMAGE**]
+![SlowMotion-Inspector](Images/SlowMotionExample-Inspector.png)
 
 And we're done, run the scene and when you press 's' time should slow down for a brief duration.  In my scene I've also dropped in a **MovingPlatform** from the earlier example [**LINK**] to make it more obvious.
-
-[**GIF**]
 
