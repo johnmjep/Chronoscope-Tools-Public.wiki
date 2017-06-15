@@ -1,4 +1,4 @@
-In this example we'll use ChronoscopeContinuous to control a slow motion effect in the **SmashyBlocks** [**LINK**] scene.  This works by changing `Time.timeScale` over the duration of the timer.  We can make sure that the slow motion doesn't affect the timing of Chronoscope by setting our Source to use unscaled deltaTime.
+In this example we'll use ChronoscopeContinuous to control a slow motion effect in the [**SmashyBlocks**](User-Guide.Examples-and-Tutorials.SmashyBlocks) scene.  This works by changing `Time.timeScale` over the duration of the timer.  We can make sure that the slow motion doesn't affect the timing of Chronoscope by setting our Source to use unscaled deltaTime.
 
 ## The SlowMotionController.cs Script
 Create a new script called **SlowMotionController.cs** and paste in the following code, which we'll go through in a moment.
